@@ -1,9 +1,10 @@
 import { Button } from "../components/ui/button"
 
 const Home = () => {
-  return
+  return (
   <div>
-    <Button>Ecommerce</Button>
+    <Button> Ecommerce </Button>
   </div>
-}
+  );
+};
 export default Home
